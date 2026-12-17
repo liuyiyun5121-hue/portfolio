@@ -1,0 +1,15 @@
+汇文明朝体 GBK / Huiwen-MinchoGBK
+字体作者：特里王（TerryWang）
+版本：1.001
+版权：Font © Copyright 2022 TerryWang. All rights reserved.
+
+本项目使用未修改的 TrueType 字体。原字体内嵌的发行说明标注本字体开源、可免费商用，并禁止第三方以该字体牟利。
+下载来源：https://raw.githubusercontent.com/iota9star/fonts/master/huiwen-mincho/HuiwenMinchoGBK-Regular.ttf
+版本、授权与嵌入说明：https://fonts.zeoseven.com/items/437/
+作者发布页：https://tieba.baidu.com/p/9339425294
+字体发行介绍：https://zhuanlan.zhihu.com/p/12669052378
+
+字体文件内嵌声明（原文）：
+V 1.001;本字体文件开源且免费商用,禁止第三方在任何平台以任何方式用此字体牟利。如果您用付费方式获得了此字体文件,请找卖家退款
+
+网页优先加载保留原字体版权信息的 WOFF2 网页子集；完整字库随站提供。

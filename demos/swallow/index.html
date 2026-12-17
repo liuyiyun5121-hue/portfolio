@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4efe3">
+  <meta name="description" content="祥纹春燕五阶段桌面交互展示">
+  <title>祥纹春燕｜交互展示</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="experience" id="experience" data-scene="0">
+    <div class="paper" aria-hidden="true"></div>
+    <div class="wash wash-a" aria-hidden="true"></div><div class="wash wash-b" aria-hidden="true"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="identity"><div><h1>祥纹春燕</h1><p>AUSPICIOUS SWALLOWS · SPRING PATTERN</p></div><i>春</i></div>
+      <div class="top-tools"><span>滚轮切换 · 点击探索 · 鼠标响应</span><button id="resetButton" type="button" aria-label="回到开篇" title="回到开篇"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.6 6M4 5v6h6"/></svg></button></div>
+    </header>
+
+    <section class="stage" id="stage">
+      <article class="scene scene-intro active" data-scene="0">
+        <div class="intro-copy"><span>01 · 春信</span><h2>一燕衔春，<br>花意循风而生。</h2><p>燕影掠过桃枝，云气与金线沿飞行轨迹围合成春日圆景。</p></div>
+        <div class="intro-visual" id="introVisual">
+          <svg class="flight-orbit" viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="294"/><path d="M118 492C194 682 470 751 650 570C805 414 655 137 430 128"/></svg>
+          <div class="sun-disc"></div>
+          <img class="intro-scene-art" src="assets/main/intro-scene.png" alt="燕子、桃花与祥云组成的春日图景" draggable="false">
+          <img class="flying-swallow" src="assets/main/swallow.png" alt="飞燕" draggable="false">
+          <div class="intro-petals" id="introPetals" aria-hidden="true"></div>
+        </div>
+        <p class="micro-hint">移动鼠标感受春风 · 向下滚动进入纹样</p>
+      </article>
+
+      <article class="scene scene-units" data-scene="1">
+        <div class="scene-kicker"><span>02</span><b>基础纹样单元</b></div>
+        <div class="unit-stage" id="unitStage">
+          <svg class="unit-path" viewBox="0 0 1100 620" preserveAspectRatio="none" aria-hidden="true"><path d="M78 351C202 74 468 66 562 305C651 532 899 553 1030 269"/></svg>
+          <div class="unit-focus" id="unitFocus"><div class="focus-disc"><img id="unitFocusImage" src="assets/units/unit01.png" alt="春燕"></div><span id="unitNumber">01 / 06</span><h3 id="unitTitle">春燕</h3><p id="unitText">以展翅燕形作为动态核心，传达迎春、归来与生机。</p></div>
+          <div class="unit-items">
+            <button class="unit-item active" style="--x:8%;--y:57%" data-index="0"><img src="assets/units/unit01.png" alt=""><span>春燕</span></button>
+            <button class="unit-item" style="--x:24%;--y:25%" data-index="1"><img src="assets/units/unit02.png" alt=""><span>宝相花</span></button>
+            <button class="unit-item" style="--x:40%;--y:66%" data-index="2"><img src="assets/units/unit03.png" alt=""><span>桃花</span></button>
+            <button class="unit-item" style="--x:62%;--y:31%" data-index="3"><img src="assets/units/unit04.png" alt=""><span>新芽</span></button>
+            <button class="unit-item" style="--x:79%;--y:67%" data-index="4"><img src="assets/units/unit05.png" alt=""><span>云水</span></button>
+            <button class="unit-item" style="--x:94%;--y:39%" data-index="5"><img src="assets/units/unit06.png" alt=""><span>卷草</span></button>
+          </div>
+        </div>
+        <p class="micro-hint">点击任一单元，观察纹样语言与寓意</p>
+      </article>
+
+      <article class="scene scene-build" data-scene="2">
+        <div class="scene-kicker"><span>03</span><b>纹样构成过程</b></div>
+        <div class="build-space">
+          <div class="build-copy"><span id="buildNumber">01 / 06</span><h3 id="buildTitle">自然形态观察</h3><p id="buildText">从燕子掠过桃枝的姿态中，提取飞行方向与春日意象。</p><small>滚轮继续推进本页六个步骤</small></div>
+          <div class="build-visual"><div class="build-rings"><i></i><i></i><i></i></div><div class="build-image-wrap" id="buildImageWrap"><img id="buildImage" src="assets/build/step01.png" alt="自然形态观察"></div></div>
+          <div class="build-rail">
+            <button class="build-step active" data-step="0"><span>01</span><b>形态观察</b></button><button class="build-step" data-step="1"><span>02</span><b>几何骨架</b></button><button class="build-step" data-step="2"><span>03</span><b>元素重组</b></button><button class="build-step" data-step="3"><span>04</span><b>色彩填充</b></button><button class="build-step" data-step="4"><span>05</span><b>四燕环绕</b></button><button class="build-step" data-step="5"><span>06</span><b>完整纹样</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="scene scene-reveal" data-scene="3">
+        <div class="scene-kicker"><span>04</span><b>祥纹合璧</b></div>
+        <div class="reveal-space" id="revealSpace">
+          <div class="reveal-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img class="reveal-base" src="assets/main/motif-base.png" alt="花卉基础纹样" draggable="false">
+          <div class="swallow-ring" aria-hidden="true"><img class="swa s1" src="assets/main/swallow.png" alt=""><img class="swa s2" src="assets/main/swallow.png" alt=""><img class="swa s3" src="assets/main/swallow.png" alt=""><img class="swa s4" src="assets/main/swallow.png" alt=""></div>
+          <img class="reveal-full" src="assets/main/full-motif.png" alt="四燕环绕完整纹样" draggable="false">
+          <div class="energy-dust" id="energyDust" aria-hidden="true"></div>
+        </div>
+        <p class="micro-hint">点击纹样，重新观看四燕归位</p>
+      </article>
+
+      <article class="scene scene-explore" data-scene="4">
+        <div class="scene-kicker"><span>05</span><b>春景游观</b></div>
+        <div class="light-wash" aria-hidden="true"></div>
+        <div class="motif-shadow" aria-hidden="true"><img src="assets/main/full-motif.png" alt=""></div>
+        <div class="explore-motif" id="exploreMotif"><img src="assets/main/full-motif.png" alt="祥纹春燕完整纹样" draggable="false"></div>
+        <aside class="detail-card" id="detailCard"><span id="detailIndex">01 / 04</span><h3 id="detailTitle">四燕环绕</h3><p id="detailText">四只春燕首尾相接，构成循环往复的团花节奏。</p></aside>
+        <div class="spring-seal" aria-hidden="true">燕<br>舞<br>春<br>朝</div>
+        <p class="micro-hint">移动鼠标，探索纹样细节与纸上浮雕光影</p>
+      </article>
+    </section>
+
+    <nav class="chapter-nav" aria-label="场景导航">
+      <button class="chapter active" data-target="0"><i></i><span>01</span><b>春信</b></button><button class="chapter" data-target="1"><i></i><span>02</span><b>单元</b></button><button class="chapter" data-target="2"><i></i><span>03</span><b>构成</b></button><button class="chapter" data-target="3"><i></i><span>04</span><b>团花</b></button><button class="chapter" data-target="4"><i></i><span>05</span><b>春景</b></button>
+    </nav>
+
+    <footer class="stage-footer"><div class="caption"><i></i><p id="caption">燕影衔来第一缕春风，桃花、祥云与金线随之舒展。</p></div><div class="controls"><button id="previousButton" aria-label="上一阶段">←</button><span id="sceneCount">01</span><div id="progress"><i class="active"></i><i></i><i></i><i></i><i></i></div><span>05</span><button id="nextButton" aria-label="下一阶段">→</button></div></footer>
+    <div id="clickLayer" aria-hidden="true"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
